@@ -1,0 +1,35 @@
+# grpc란?
+- 구글에서 개발한 어느 환경에서 실행할 수 있는 최신 오픈 소스 고성능 RPC 프레임워크
+- Server/stub 구조로 이루어져 있음.
+## Stub?
+- Parameter 객체를 Message로 Marshalling/UnMarshalling(객체를 byte stream으로, byte stream을 객체로)하는 레이어
+
+## Protocol Buffer?
+- grpc의 IDL
+- 직렬화 데이터 구조
+- 언어의 종속성 없이 통신하기 위한 데이터 타입을 정의해야 하는데 이를 `proto file`이라고 부름
+- protofile 예제
+```shell
+message Person {
+ string name = 1;
+ int32 id = 2;
+ bool has_ponycopter = 3;
+```
+이 파일을 `protoc 컴파일러`
+
+# grpc 장점?
+
+- Protocol Buffer 기반 바이너리 프로토콜을 사용해 기존 REST 등에서 사용된 JSON, XML 포맷의 text 기반 통신 비효율을 해결합니다.
+- HTTP/2 특징 위에서 구현되어 통신속도가 빠릅니다.
+    - Binary Framing Layer : 데이터를 바이너로 이뤄진 프레임으로 전달, 송/수신 레이어에서 다시 재조립하는 기능을 제공하는 HTTP2에서 도입된 계층
+    - Multiflexing 지원. 비동기, 양방향 데이터 통신
+    - 서버 푸시, 스트림 우선순위 등의 특징과 함께 성능이 대폭 개선됨
+
+# grpc 단점?
+
+- 데이터 스키마 수정 시 서버 및 클라이언트 코드를 모두 변경해야 합니다.
+- human readable하지 않습니다.
+
+![images_dojun527_post_e9c54426-d17c-448e-9d9b-ba3b4e86bb98_스크린샷 2021-02-14 오후 11 09 45](https://github.com/user-attachments/assets/d794d800-184b-4f63-946f-9f662f9833c0)
+
+
