@@ -1,6 +1,8 @@
 # grpc란?
 - 구글에서 개발한 어느 환경에서 실행할 수 있는 최신 오픈 소스 고성능 RPC 프레임워크
+- 프로토콜 버퍼를 인터페이스 정의 언어( IDL )와 기본 메시지 교환 형식으로 사용할 수 있음.
 - Server/stub 구조로 이루어져 있음.
+- HTTP/2 기반
 ## Stub?
 - Parameter 객체를 Message로 Marshalling/UnMarshalling(객체를 byte stream으로, byte stream을 객체로)하는 레이어
 
