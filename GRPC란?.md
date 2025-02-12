@@ -35,5 +35,7 @@ message Person {
 
 # 참고 문헌
 [GRPC 정리](https://github.com/binghe819/TIL/blob/master/Network/grpc/grpc_java/grpc_java.md)
+
 [GRPC Ref](https://grpc.io/docs/)
+
 [Spring GRPC](https://docs.spring.io/spring-grpc/reference/)
