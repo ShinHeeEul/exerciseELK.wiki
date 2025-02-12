@@ -6,7 +6,14 @@
 - 기본적으로 gRPC는 HTTP/2 스트림 ID와 RPC 메서드명을 기반으로 요청을 구분
 
 ## Stub?
-- Parameter 객체를 Message로 Marshalling/UnMarshalling(객체를 byte stream으로, byte stream을 객체로)하는 레이어
+- Parameter 객체를 Message로 Marshalling/UnMarshalling(객체를 byte stream으로, byte stream을 객체로)
+
+## Stub 종류?
+Stub 유형 | 동작 방식 | 특징 | 사용 예시
+-- | -- | -- | --
+BlockingStub | 동기(Blocking) | 요청을 보내면 응답이 올 때까지 기다림 | 일반적인 RPC 호출, 간단한 요청-응답 처리 |
+FutureStub | 비동기(Non-Blocking) | `Future`객체 반환, 응답을 기다리지 않고 다른 작업 수행 가능 | 대량 요청 처리, 비동기 작업 필요 시
+AsyncStub | 콜백 기반 비동기(Non-Blocking) | 콜백(Callback) 방식으로 응답을 처리 | 스트리밍, 고성능 처리가 필요한 경우
 
 ## Protocol Buffer?
 - grpc의 IDL
