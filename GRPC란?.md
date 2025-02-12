@@ -34,6 +34,24 @@ message Person {
 
 - 데이터 스키마 수정 시 서버 및 클라이언트 코드를 모두 변경해야 합니다. - restful API와 다르게 HATEOAS를 지원하지 않음.
 
+# grpc ProtoBuffer 타입
+Proto Type | Notes
+-- | --
+double |  
+float |  
+int32 | Uses variable-length encoding. Inefficient for encoding negative numbers – if your field is likely to have negative values, use sint32 instead.
+int64 | Uses variable-length encoding. Inefficient for encoding negative numbers – if your field is likely to have negative values, use sint64 instead.
+uint32 | Uses variable-length encoding.
+uint64 | Uses variable-length encoding.
+sint32 | Uses variable-length encoding. Signed int value. These more efficiently encode negative numbers than regular int32s.
+sint64 | Uses variable-length encoding. Signed int value. These more efficiently encode negative numbers than regular int64s.
+fixed32 | Always four bytes. More efficient than uint32 if values are often greater than 228.
+fixed64 | Always eight bytes. More efficient than uint64 if values are often greater than 256.
+sfixed32 | Always four bytes.
+sfixed64 | Always eight bytes.
+bool |  
+string | A string must always contain UTF-8 encoded or 7-bit ASCII text, and cannot be longer than 232.
+bytes | May contain any arbitrary sequence of bytes no longer than 232.
 
 # 참고 문헌
 [GRPC 정리](https://github.com/binghe819/TIL/blob/master/Network/grpc/grpc_java/grpc_java.md)
@@ -43,3 +61,5 @@ message Person {
 [Spring GRPC](https://docs.spring.io/spring-grpc/reference/)
 
 [grpc vs rest](https://aws.amazon.com/ko/compare/the-difference-between-grpc-and-rest/)
+
+[grpc 타입](https://protobuf.dev/programming-guides/proto3/)
