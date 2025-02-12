@@ -55,6 +55,19 @@ bool |  
 string | A string must always contain UTF-8 encoded or 7-bit ASCII text, and cannot be longer than 232.
 bytes | May contain any arbitrary sequence of bytes no longer than 232.
 
+# gRPC의 서비스 형태
+Unary RPC
+클라이언트에서 요청를 보내고 서버에서 응답을 던짐
+
+Server Streaming RPC
+클라이언트에서 요청을 보내고 서버에서 스트림을 던짐
+
+Client Streaming RPC
+클라이언트에서 스트림을 서버에 던지고 서버에서 응답 받음
+
+Bidirectional Streaming RPC
+클라이언트와 서버가 서로 독립적인 스트림을 주고 받음
+
 # 참고 문헌
 [GRPC 정리](https://github.com/binghe819/TIL/blob/master/Network/grpc/grpc_java/grpc_java.md)
 
@@ -65,3 +78,5 @@ bytes | May contain any arbitrary sequence of bytes no longer than 232.
 [grpc vs rest](https://aws.amazon.com/ko/compare/the-difference-between-grpc-and-rest/)
 
 [grpc 타입](https://protobuf.dev/programming-guides/proto3/)
+
+[grpc 서비스 형태](https://breezymind.com/grpc-unary-rpc/)
