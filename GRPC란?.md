@@ -41,7 +41,7 @@ message Person {
 
 # grpc 단점?
 
-- 데이터 스키마 수정 시 서버 및 클라이언트 코드를 모두 변경해야 합니다. - restful API와 다르게 HATEOAS를 지원하지 않음.
+- 데이터 스키마 수정 시 서버 및 클라이언트 코드를 모두 변경해야 합니다. - restful API와 다르게 HATEOAS를 지원하지 않음. + Client와 Server에 정의되어 있는 .proto 파일을 재정의해줘야한다.
 
 # grpc ProtoBuffer 타입
 Proto Type | Notes
