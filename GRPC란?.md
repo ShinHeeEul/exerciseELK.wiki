@@ -39,3 +39,5 @@ message Person {
 [GRPC Ref](https://grpc.io/docs/)
 
 [Spring GRPC](https://docs.spring.io/spring-grpc/reference/)
+
+[grpc vs rest](https://aws.amazon.com/ko/compare/the-difference-between-grpc-and-rest/)
