@@ -14,8 +14,11 @@ message Person {
  string name = 1;
  int32 id = 2;
  bool has_ponycopter = 3;
+}
 ```
-이 파일을 `protoc 컴파일러`
+이 파일을 `protoc 컴파일러`로 컴파일해서 언어에 종속적인 데이터 타입으로 변환
+
+![images_dojun527_post_e9c54426-d17c-448e-9d9b-ba3b4e86bb98_스크린샷 2021-02-14 오후 11 09 45](https://github.com/user-attachments/assets/d794d800-184b-4f63-946f-9f662f9833c0)
 
 # grpc 장점?
 
@@ -27,9 +30,4 @@ message Person {
 
 # grpc 단점?
 
-- 데이터 스키마 수정 시 서버 및 클라이언트 코드를 모두 변경해야 합니다.
-- human readable하지 않습니다.
-
-![images_dojun527_post_e9c54426-d17c-448e-9d9b-ba3b4e86bb98_스크린샷 2021-02-14 오후 11 09 45](https://github.com/user-attachments/assets/d794d800-184b-4f63-946f-9f662f9833c0)
-
-
+- 데이터 스키마 수정 시 서버 및 클라이언트 코드를 모두 변경해야 합니다. - restful API와 다르게 HATEOAS를 지원하지 않음.
