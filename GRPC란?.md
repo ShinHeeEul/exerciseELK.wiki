@@ -3,6 +3,8 @@
 - 프로토콜 버퍼를 인터페이스 정의 언어( IDL )와 기본 메시지 교환 형식으로 사용할 수 있음.
 - Server/stub 구조로 이루어져 있음.
 - HTTP/2 기반
+- 기본적으로 gRPC는 HTTP/2 스트림 ID와 RPC 메서드명을 기반으로 요청을 구분
+
 ## Stub?
 - Parameter 객체를 Message로 Marshalling/UnMarshalling(객체를 byte stream으로, byte stream을 객체로)하는 레이어
 
