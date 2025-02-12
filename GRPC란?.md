@@ -31,3 +31,9 @@ message Person {
 # grpc 단점?
 
 - 데이터 스키마 수정 시 서버 및 클라이언트 코드를 모두 변경해야 합니다. - restful API와 다르게 HATEOAS를 지원하지 않음.
+
+
+# 참고 문헌
+[GRPC 정리](https://github.com/binghe819/TIL/blob/master/Network/grpc/grpc_java/grpc_java.md)
+[GRPC Ref](https://grpc.io/docs/)
+[Spring GRPC](https://docs.spring.io/spring-grpc/reference/)
