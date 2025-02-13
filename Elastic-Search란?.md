@@ -1,7 +1,7 @@
 > Elastic Search는 상용화가 되면서 AWS의 Open Search가 주가 되었습니다.
 
 # Elastic Search란?
-- Apache Lucene(자바로 만들어진 고성능 정보 검색 라이브러리)에 구축되어 배포된 검색 및 분석 엔진
+- Apache Lucene(자바로 만들어진 고성능 정보 검색 라이브러리, 로그 분석에 최적)에 구축되어 배포된 검색 및 분석 엔진
 - Logstash나 Kinesis Data Firehose와 같은 수집 도구나 API를 사용해 ElasticSearch로 전송
 - 역 인덱스 방식으로 빠르게 탐색
 
