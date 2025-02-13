@@ -25,6 +25,10 @@
 ### 스태시를 선택하여 데이터 전송
 - ElasticSearch, cloudwatch, csv, datadog 등 다양한 출력 플러그인 선택 가능
 
+# FileBeat와의 차이?
+![image](https://github.com/user-attachments/assets/89631d95-aa42-4b96-a2b4-79533d7734dc)
+
+
 # 참조
 [logstash 공식 문서](https://www.elastic.co/kr/logstash)
 
