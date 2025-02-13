@@ -4,3 +4,4 @@
 # 공부 사항
 - [COAP란?](https://github.com/ShinHeeEul/exerciseETL/wiki/COAP%EB%9E%80%3F)
 - [GRPC란?](https://github.com/ShinHeeEul/exerciseETL/wiki/GRPC%EB%9E%80%3F)
+- [Kafka란?](https://github.com/ShinHeeEul/exerciseETL/wiki/Kafka%EB%9E%80%3F)
