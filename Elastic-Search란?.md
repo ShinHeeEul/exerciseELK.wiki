@@ -16,9 +16,18 @@
 ![image](https://github.com/user-attachments/assets/fcb31308-a092-4720-a0ee-b8d80759370c)
 
 ## 인덱스 vs 역 인덱스
-
+- 만약 `fox`라는 단어를 찾는다고 가정해보자.
+### 역 인덱스
+- 역 인덱스 방식은 `fox`라는 단어가 포함된 페이지의 배열을 조회한다.
+- 이후 이 배열을 탐색한다.
+- O(M) (배열의 크기)
+### 인덱스
+- `fox`가 pk가 아니라면, 넌 클러스터드 인덱스를 통해 `fox`의 pk 값을 알아내고, 클러스터드 인덱스를 통해 페이지 번호를 조회한다.
+- O(logN) (N : 테이블의 크기)
 
 # 참조
 [AWS - Elastic Search란 무엇인가요?](https://aws.amazon.com/ko/what-is/elasticsearch/)
+
 [역색인이란?](https://steady-coding.tistory.com/581)
+
 [역인덱스 ref](https://esbook.kimjmin.net/06-text-analysis/6.1-indexing-data)
