@@ -1,4 +1,4 @@
-> Elastic Search는 상용화가 되면서 AWS의 Open Search가 되세가 되었습니다.
+> Elastic Search는 상용화가 되면서 AWS의 Open Search가 주가 되었습니다.
 
 # Elastic Search란?
 - Apache Lucene(자바로 만들어진 고성능 정보 검색 라이브러리)에 구축되어 배포된 검색 및 분석 엔진
