@@ -2,8 +2,7 @@
 - 실시간 파이프라인 기능을 갖춘 오픈 소스 데이터 수집 엔진
 - 크게 입력, 필터, 출력으로 나누어짐.
 - LogStash는 형식이나 복잡성과 관계 없이 데이터를 동적으로 수집, 전환, 전송
-- 영속성 큐를 활용해 최소 1회 전송 보장
-- 
+- Persistent Queue, Dead Letter Queue를 활용해 최소 1회 전송 보장 (메시지를 저장하고, 실패한 메시지를 따로 모아 전송)
 
 ![logstash2](https://github.com/user-attachments/assets/c22a27da-aa14-440e-9f1e-de9badd8aba5)
 
@@ -28,4 +27,5 @@
 
 # 참조
 [logstash 공식 문서](https://www.elastic.co/kr/logstash)
+
 [logstash grok pattern](https://sjh836.tistory.com/69)
