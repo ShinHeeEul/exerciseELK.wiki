@@ -1,1 +1,6 @@
+# 설계
 - [설계전 고려 사항](https://github.com/ShinHeeEul/exerciseETL/wiki/%EC%84%A4%EA%B3%84-%EC%A0%84-%EA%B3%A0%EB%A0%A4-%EC%82%AC%ED%95%AD)
+
+## 공부 사항
+- [COAP란?](https://github.com/ShinHeeEul/exerciseETL/wiki/COAP%EB%9E%80%3F)
+- [GRPC란?](https://github.com/ShinHeeEul/exerciseETL/wiki/GRPC%EB%9E%80%3F)
