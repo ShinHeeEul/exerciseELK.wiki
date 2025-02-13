@@ -23,7 +23,7 @@
 
 ## 출력
 ### 스태시를 선택하여 데이터 전송
-- ElasticSearch, cloudwatch, csv, datadog 등 다양한 출력 플러그인 선택 가
+- ElasticSearch, cloudwatch, csv, datadog 등 다양한 출력 플러그인 선택 가능
 
 # 참조
 [logstash 공식 문서](https://www.elastic.co/kr/logstash)
