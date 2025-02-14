@@ -28,7 +28,7 @@
 # FileBeat와의 차이?
 ![image](https://github.com/user-attachments/assets/89631d95-aa42-4b96-a2b4-79533d7734dc)
 
-# LogbackLogStashEncoder
+# Logback-LogStashEncoder
 ```xml
 <appender name="LOGSTASH" class="net.logstash.logback.appender.LogstashTcpSocketAppender">
     <destination>logstash-host:5044</destination> <!-- Logstash 서버 주소 -->
