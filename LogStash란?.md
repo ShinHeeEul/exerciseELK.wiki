@@ -28,6 +28,15 @@
 # FileBeat와의 차이?
 ![image](https://github.com/user-attachments/assets/89631d95-aa42-4b96-a2b4-79533d7734dc)
 
+## Logback-LogStash-Encoder
+```xml
+<appender name="LOGSTASH" class="net.logstash.logback.appender.LogstashTcpSocketAppender">
+    <destination>logstash-host:5044</destination> <!-- Logstash 서버 주소 -->
+    <encoder class="net.logstash.logback.encoder.LogstashEncoder"/>
+</appender>
+```
+- 이런 식으로 하면 FileBeat 없이 애플리케이션 레벨에서 log Stash로 전송 가능
+- Filebeat가 최소 한번 전송을 보장해주다보니, 안정성은 좀 떨어지되, 실시간성이 더 좋음.
 
 # 참조
 [logstash 공식 문서](https://www.elastic.co/kr/logstash)
