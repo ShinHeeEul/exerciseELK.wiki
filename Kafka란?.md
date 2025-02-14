@@ -52,9 +52,14 @@
 - KRaft로 가며 성능이 개선되었음.
 - zookeeper의 역할이 KRaft Controller가 담당하게 되었음.
 
+## Rabbit MQ vs Kafka vs Redis Pub/Sub
+![image](https://github.com/user-attachments/assets/68c74f83-ebbf-48e2-805a-02d2dbe333b7)
+
 # 참고
 https://kafka.apache.org/documentation/
 
 https://syk531.tistory.com/89#Raft%--%ED%--%--%EB%A-%-C%ED%--%A-%EC%BD%-C%EC%-D%B-%EB%-E%--%-F
 
 https://www.sktenterprise.com/bizInsight/blogDetail/dev/9570
+
+https://velog.io/@mdy0102/MQ-%EB%B9%84%EA%B5%90-Kafka-RabbitMQ-Redis
