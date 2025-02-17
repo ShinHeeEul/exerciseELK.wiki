@@ -7,7 +7,7 @@
 
 # RDD(Resilient Distributed Dataset)란?
 - 탄력적인 분산 데이터 셋
-- mapreduce 작업을 수행하고, transformation과 action이라는 두가지 방식으로 동
+- mapreduce 작업을 수행하고, transformation과 action이라는 두가지 방식으로 동작
 - Spark에서 RDD를 메모리에 유지하여 병렬 작업 시 효율적으로 재사용 가능
 - 병렬 작업에서 사용할 수 잇는 공유 변수 제공( 메모리에 값을 캐싱하는 : broadCast, 오직 더해지기만 하는 : accumulators)
 - 드라이버 프로그램에서 기존 컬렉션을 병렬화 or HDFS와 같은 외부 스토리지 시스템에서 데이터 세트 참조
