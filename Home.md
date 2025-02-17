@@ -10,3 +10,4 @@
 - [LogStash란?](https://github.com/ShinHeeEul/exerciseETL/wiki/LogStash%EB%9E%80%3F)
 - [ElasticSearch란?](https://github.com/ShinHeeEul/exerciseETL/wiki/Elastic-Search%EB%9E%80%3F)
 - [Kibana란?](https://github.com/ShinHeeEul/exerciseELK/wiki/Kibana%EB%9E%80%3F)
+- [Spark란?](https://github.com/ShinHeeEul/exerciseELK/wiki/Spark%EB%9E%80%3F)
