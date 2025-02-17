@@ -31,6 +31,9 @@ JavaRDD<Integer> distData = sc.parallelize(data);
 
 # 참조
 [Apache Spark란?](https://mangkyu.tistory.com/128)
+
 [Apache Spark Ref](https://spark.apache.org/docs/latest/index.html)
+
 [RDD란?](https://mengu.tistory.com/27)
+
 [Data Set & Data Frame](https://spark.apache.org/docs/latest/sql-programming-guide.html)
