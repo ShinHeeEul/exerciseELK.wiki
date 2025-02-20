@@ -5,11 +5,17 @@
 - Atomic한 특성이 있음
 - Critical Section에 대한 동기화 제공
 - 서로 다른 Transaction Read / Write 제공
+<img width="372" alt="1681235846912" src="https://github.com/user-attachments/assets/6dee5f33-f798-4999-abc7-c8470e41bf26" />
 
 ## Java의 변수를 활용해도 되잖아?
 - 서버가 여러대인 경우 Consistency 문제 발생
 - Multi-Threaded 환경에서 Race Condition이 발생할 수 있음.
 - 사실 ConCurrent 패키지가 있어서 서버가 한대 뿐이라면, Redis를 쓰지 않아도 된다.
+
+## 왜 싱글 스레드로 만들어졌을까?
+- 동시성 문제 단순화 가능
+- 인 메모리 특성상 빠른 I/O 제공 가능
+- 컨텍스트 스위칭에 드는 오버헤드 최소화 가능
 
 # Redis 아키텍처 구성
 ## Replication
@@ -65,3 +71,4 @@
 # 참고
 [테코톡 - 디디의 Redis](https://www.youtube.com/watch?v=Gimv7hroM8A&t=538s)
 [NHN Forward 2021 - Redis 야무지게 사용하기](https://www.youtube.com/watch?v=92NizoBL4uA)
+[매일메일 - Redis](https://www.maeil-mail.kr/question/140)
