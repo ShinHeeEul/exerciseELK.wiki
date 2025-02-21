@@ -6,7 +6,7 @@
 - 기본적으로 gRPC는 HTTP/2 스트림 ID와 RPC 메서드명을 기반으로 요청을 구분
 
 ## Stub?
-- Parameter 객체를 Message로 Marshalling/UnMarshalling(객체를 byte stream으로, byte stream을 객체로)
+- Stub compiler 가 IDL 파일을 읽어 원하는 language 로 생성하고 파라미터를 변환(Marshalling)/역변환(Marshalling) 처리하여 RPC 프로토콜로 전달한다.(객체를 byte stream으로, byte stream을 객체로)
 
 ## Stub 종류?
 Stub 유형 | 동작 방식 | 특징 | 사용 예시
